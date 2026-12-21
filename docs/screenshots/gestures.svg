@@ -38,18 +38,20 @@
     <text x="300" y="192" fill="#eff0f1" font-size="12" text-anchor="middle">move the selection (2D)</text>
   </g>
 
-  <!-- Panel 3: commit -->
+  <!-- Panel 3: commit (lifting is NOT a swipe: no arrows here —
+       solid fingers on the pad, dashed ghosts hovering above it) -->
   <g>
-    <text x="500" y="30" fill="#eff0f1" font-size="14" font-weight="bold" text-anchor="middle">Commit</text>
-    <rect x="440" y="70" width="120" height="80" rx="12" fill="#2a2e32" stroke="#5caae9" stroke-width="2"/>
-    <circle cx="475" cy="115" r="11" fill="#8ab4f8" stroke="#1b1e21" stroke-width="2"/>
-    <circle cx="500" cy="115" r="11" fill="#8ab4f8" stroke="#1b1e21" stroke-width="2"/>
-    <circle cx="525" cy="115" r="11" fill="#8ab4f8" stroke="#1b1e21" stroke-width="2"/>
-    <line x1="475" y1="98" x2="475" y2="60" stroke="#3daee9" stroke-width="3" marker-end="url(#arrow)"/>
-    <line x1="500" y1="98" x2="500" y2="60" stroke="#3daee9" stroke-width="3" marker-end="url(#arrow)"/>
-    <line x1="525" y1="98" x2="525" y2="60" stroke="#3daee9" stroke-width="3" marker-end="url(#arrow)"/>
-    <text x="500" y="175" fill="#b7bcc1" font-size="12" text-anchor="middle">lift the fingers</text>
+    <text x="500" y="26" fill="#eff0f1" font-size="14" font-weight="bold" text-anchor="middle">Commit</text>
+    <rect x="440" y="82" width="120" height="68" rx="12" fill="#2a2e32" stroke="#5caae9" stroke-width="2"/>
+    <circle cx="475" cy="122" r="11" fill="#8ab4f8" stroke="#1b1e21" stroke-width="2"/>
+    <circle cx="500" cy="122" r="11" fill="#8ab4f8" stroke="#1b1e21" stroke-width="2"/>
+    <circle cx="525" cy="122" r="11" fill="#8ab4f8" stroke="#1b1e21" stroke-width="2"/>
+    <circle cx="475" cy="56" r="11" fill="none" stroke="#8ab4f8" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="500" cy="56" r="11" fill="none" stroke="#8ab4f8" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="525" cy="56" r="11" fill="none" stroke="#8ab4f8" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="500" y="175" fill="#b7bcc1" font-size="12" text-anchor="middle">lift the fingers (not a swipe!)</text>
     <text x="500" y="192" fill="#eff0f1" font-size="12" text-anchor="middle">focus the ringed window</text>
+    <text x="500" y="209" fill="#b7bcc1" font-size="11" text-anchor="middle">an up-SWIPE is a no-op — lifting is the commit</text>
   </g>
 
   <!-- Panel 4: show desktop -->
