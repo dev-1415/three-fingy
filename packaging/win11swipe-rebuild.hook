@@ -1,0 +1,14 @@
+[Trigger]
+# Rebuild the win11swipe KWin plugin whenever the kwin package is upgraded.
+# KWin bakes its version into the plugin interface IID
+# (org.kde.kwin.PluginFactoryInterface<major>.<minor>.<patch>) and refuses
+# to load plugins with a mismatching IID, so after a kwin upgrade the old
+# .so simply stops loading until it is rebuilt against the new headers.
+Type = Package
+Operation = Upgrade
+Target = kwin
+
+[Action]
+Description = Rebuilding the win11swipe KWin plugin for the new KWin version...
+When = PostTransaction
+Exec = /usr/local/bin/win11swipe-rebuild

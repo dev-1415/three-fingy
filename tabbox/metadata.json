@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "KWin/WindowSwitcher",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "three-fingy"
+            }
+        ],
+        "Description": "A Windows 10/11 style Alt+Tab switcher: a centered 2D grid of window thumbnails with icon+title tiles and an accent selection ring",
+        "Icon": "view-grid-symbolic",
+        "Id": "win11_grid",
+        "License": "GPL-3.0-or-later",
+        "Name": "Windows 11 Grid",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API": "declarativeappletscript"
+}

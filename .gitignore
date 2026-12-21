@@ -1,0 +1,11 @@
+# Build artifacts
+build/
+*.o
+*.so
+compile_commands.json
+.cache/
+
+# Editor/OS droppings
+*~
+*.swp
+.DS_Store

@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "EnabledByDefault": true,
+        "Name": "Windows 11 Swipe",
+        "Description": "Windows 10/11 style 3-finger horizontal swipe window switcher for KWin",
+        "Icon": "view-grid-symbolic",
+        "Version": "1.0.0",
+        "License": "GPL-3.0-or-later",
+        "Authors": [
+            {
+                "Name": "three-fingy"
+            }
+        ]
+    }
+}
