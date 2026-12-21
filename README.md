@@ -21,6 +21,20 @@ KDE Plasma 6 (Wayland) — built and tested on CachyOS/Arch, KWin 6.8.
   every knob; gesture values and card opacity/style apply **live**, no
   restarts.
 
+## At a glance
+
+Windows-10/11-style switcher, replicated tile-for-tile in the stock KDE
+arrangement — bare rounded thumbnails, app icon on the thumbnail edge,
+centred title, selection ring — on a genuinely blurred desktop:
+
+| `blur` (frosted sheen + edge light) | `transparent` (clean see-through) |
+|:---:|:---:|
+| ![switcher in blur style](docs/screenshots/switcher-blur.png) | ![switcher in transparent style](docs/screenshots/switcher-transparent.png) |
+
+The whole gesture vocabulary on one sheet:
+
+![Gesture cheat-sheet: trigger, navigate, commit, show desktop, native 4-finger](docs/screenshots/gestures.svg)
+
 ## Components
 
 | # | Component | What it is | Where it goes |
